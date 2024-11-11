@@ -2,7 +2,7 @@ Welcome to the STS: Getting Started in Godot wiki!
 
 # Getting Started in Godot - STS
 
-### Learning Objectives 🎯
+## Learning Objectives 🎯
 * [ ] Download & Setup a Godot project
 * [ ] Learn about Godot's basic architecture
 * [ ] Understand & move around in Godot Scenes
@@ -11,9 +11,11 @@ Welcome to the STS: Getting Started in Godot wiki!
 * [ ] Basics of Lighting & Audio
 * [ ] Learn how to Build & Test a Godot Project
 
----
+## Get Started 
+* [What is a Game Engine?](https://github.com/software-training-for-students/getting-started-in-godot/wiki/What-is-a-Game-Engine%3F)
+* [Solar System Activity (coming soon)]()
 
-### Troubleshooting Guide 🐞
+## Troubleshooting Guide 🐞
 
 You can of course ask one of your lovely STS guides for help if you get stuck at any point during this demo, but there are often more of you then there are of us!
 
@@ -23,7 +25,3 @@ If you find yourself stuck with problems in your project, such as cryptic error 
 2. **Ask your neighbor or fellow classmates!** If it is a common issue, someone else probably has encountered it and may already have a solution.
 3. **Google is your best friend**. Part of being a pro-game developer is understanding how to google technical questions, or find what you need in the manual/documentation. 
    Unity has a great community around it. You likely will find answers to issues on the [Unity Community](http://unity3d.com/community) website, [Stack Overflow](http://stackoverflow.com/), or elsewhere on the web.
-
-## Get Started 
-* [What is a Game Engine?](https://github.com/software-training-for-students/intro-unity-solar-system/wiki/What-is-a-Game-Engine%3F)
-* [Solar System Activity (coming soon)]()

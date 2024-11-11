@@ -1,6 +1,8 @@
 Welcome to the STS: Getting Started in Godot wiki!
 
 # Getting Started in Godot - STS
+* [Solar System Activity (coming soon)]()
+* [Official Godot Intro Mannual](https://docs.godotengine.org/en/stable/getting_started/introduction/introduction_to_godot.html#how-does-it-work-and-look)
 
 ## Learning Objectives 🎯
 * [ ] Download & Setup a Godot project
@@ -13,7 +15,6 @@ Welcome to the STS: Getting Started in Godot wiki!
 
 ## Get Started 
 * [What is a Game Engine?](https://github.com/software-training-for-students/getting-started-in-godot/wiki/What-is-a-Game-Engine%3F)
-* [Solar System Activity (coming soon)]()
 
 ## Troubleshooting Guide 🐞
 
